@@ -1,0 +1,7 @@
+{
+  "name": "MetroGo - Bilhetes de Metrô",
+  "description": "Aplicativo moderno para compra de bilhetes, visualização de mapas em tempo real e acompanhamento de rotas de metrô.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
